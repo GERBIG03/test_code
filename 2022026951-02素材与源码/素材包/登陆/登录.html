@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <title>Home</title>
+    <!-- Meta-Tags -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8">
+    <meta name="keywords" content="">
+    <script>
+        addEventListener("load", function () {
+            setTimeout(hideURLbar, 0);
+        }, false);
+
+        function hideURLbar() {
+            window.scrollTo(0, 1);
+        }
+    </script>
+    <!-- //Meta-Tags -->
+    <!-- Index-Page-CSS -->
+    <link rel="stylesheet" href="css/style.css" type="text/css" media="all">
+    <!-- easy-responsive-tabs css -->
+    <link rel="stylesheet" href="css/easy-responsive-tabs.css" type="text/css" media="all" />
+    <link href="http://fonts.googleapis.com/css?family=PT+Sans:400,400i,700,700i" rel="stylesheet">
+
+</head>
+
+<body>
+    <h1 class="title-agile text-center">证件招领自助平台</h1>
+    <div class="w3ls-main">
+        <!--/tabs-->
+        <div class="responsive_tabs w3ls_tab">
+            <div id="horizontalTab">
+                <ul class="resp-tabs-list">
+                    <li style="width: 95%;font-size: 25px;">基本信息</li>
+                    <!-- <li>其他信息</li>
+                    <li>用户注册</li> -->
+                </ul>
+                <div class="resp-tabs-container">
+                    <!--tab_one-->
+                    <div class="tab1">
+                        <div class="agile_pay">
+                            <form action="#" method="post" class="creditly-card-form shopf-sear-headinfo_form">
+                                <section class="creditly-wrapper payf_wrapper">
+                                    <div class="credit-card-wrapper">
+                                        <div class="first-row form-group">
+                                            <div class="controls">
+                                                <label class="control-label" style="font-size: 25px;">用户名</label>
+                                                <input id="userName" class="billing-address-name form-control" type="text" name="name" placeholder="请书写您的用户名">
+                                            </div>
+                                            <div class="paymntf_card_number_grids">
+                                                <div class="fpay_card_number_grid_left">
+                                                    <div class="controls">
+                                                        <label class="control-label" style="font-size: 25px;">密码</label>
+                                                        <input id="password" class="number credit-card-number form-control" type="text" name="number" inputmode="numeric" autocomplete="cc-number"
+                                                            autocompletetype="cc-number" x-autocompletetype="cc-number" placeholder="请输入密码">
+                                                    </div>
+                                                </div>
+                                                <div class="fpay_card_number_grid_right">
+                                                    <div class="controls">
+                                                        <label class="control-label" style="font-size: 25px;">地点与设备信息（不可操作）</label>
+                                                        <input id="location" class="security-code form-control" Â· inputmode="numeric" type="text" name="security-code" placeholder="沈阳地区壹号机器(10001)" disabled>
+                                                    </div>
+                                                </div>
+                                                <div class="clear"> </div>
+                                            </div>
+                                            <div class="controls">
+                                                <label class="control-label" style="font-size: 25px;">时间（不可操作）</label>
+                                                <input id="date" class="expiration-month-and-year form-control" type="text" name="expiration-month-and-year" placeholder="MM / YY" disabled>
+                                            </div>
+                                        </div>
+                                        <button class="submit" id="login">
+                                            <span id="next">欢迎使用</span>
+                                        </button>
+                                    </div>
+                                </section>
+                            </form>
+
+                        </div>
+
+<!-- 
+                        <div class="agile_pay">
+                            <div class="vertical_post">
+                                <form action="#" method="post">
+                                    <h2 style="font-size: 25px;">选择您的业务</h2>
+                                    <div class="swit-radio" id="select">
+                                        <div class="check_box_one">
+                                            <div class="radio_one">
+                                                <label style="font-size: 25px;">
+                                                    <input type="radio" name="radio" class="choose" checked="true">
+                                                    <i></i>存储业务办理</label>
+                                            </div>
+                                        </div>
+                                        <div class="check_box_one">
+                                            <div class="radio_one">
+                                                <label style="font-size: 25px;">
+                                                    <input type="radio" name="radio" class="choose">
+                                                    <i></i>遗失业务办理</label>
+                                            </div>
+                                        </div>
+                                        <div class="check_box_one">
+                                            <div class="radio_one">
+                                                <label>
+                                                    <input type="radio" name="radio" disabled>
+                                                    <i></i>待开放业务（不可选）</label>
+                                            </div>
+                                        </div>
+                                        <div class="check_box_one">
+                                            <div class="radio_one">
+                                                <label>
+                                                    <input type="radio" name="radio" disabled>
+                                                    <i></i>待开放业务（不可选）</label>
+                                            </div>
+                                        </div>
+                                        <div class="check_box_one">
+                                            <div class="radio_one">
+                                                <label>
+                                                    <input type="radio" name="radio" disabled>
+                                                    <i></i>待开放业务（不可选）</label>
+                                            </div>
+                                        </div>
+                                        <div class="clearfix"></div>
+                                    </div>
+                                    <h3> 其他业务</h3>
+                                    <div class="section_room_pay">
+                                        <select class="year">
+                                            <option value="">=== 更多业务请点击这里 ===</option>
+                                            <option value="empty" disabled>空业务(不可选中）</option>
+                                            <option value="empty" disabled>空业务(不可选中）</option>
+                                            <option value="empty" disabled>空业务(不可选中）</option>
+                                            <option value="empty" disabled>空业务(不可选中）</option>
+                                            <option value="empty" disabled>空业务(不可选中）</option>
+                                            <option value="empty" disabled>空业务(不可选中）</option>
+                                            <option value="empty" disabled>空业务(不可选中）</option>
+                                            <option value="empty" disabled>空业务(不可选中）</option>
+                                            <option value="empty" disabled>空业务(不可选中）</option>
+                                            <option value="empty" disabled>空业务(不可选中）</option>
+                                            <!-- <option value="ALB-NA">Allahabad Bank NetBanking</option>
+                                            <option value="ADB-NA">Andhra Bank</option>
+                                            <option value="BBK-NA">Bank of Bahrain and Kuwait NetBanking</option>
+                                            <option value="BBC-NA">Bank of Baroda Corporate NetBanking</option>
+                                            <option value="BBR-NA">Bank of Baroda Retail NetBanking</option>
+                                            <option value="BOI-NA">Bank of India NetBanking</option>
+                                            <option value="BOM-NA">Bank of Maharashtra NetBanking</option>
+                                            <option value="CSB-NA">Catholic Syrian Bank NetBanking</option>
+                                            <option value="CBI-NA">Central Bank of India</option>
+                                            <option value="CUB-NA">City Union Bank NetBanking</option>
+                                            <option value="CRP-NA">Corporation Bank</option>
+                                            <option value="DBK-NA">Deutsche Bank NetBanking</option>
+                                            <option value="DCB-NA">Development Credit Bank</option>
+                                            <option value="DC2-NA">Development Credit Bank - Corporate</option>
+                                            <option value="DLB-NA">Dhanlaxmi Bank NetBanking</option>
+                                            <option value="FBK-NA">Federal Bank NetBanking</option>
+                                            <option value="IDS-NA">Indusind Bank NetBanking</option>
+                                            <option value="IOB-NA">Indian Overseas Bank</option>
+                                            <option value="ING-NA">ING Vysya Bank (now Kotak)</option>
+                                            <option value="JKB-NA">Jammu and Kashmir NetBanking</option>
+                                            <option value="JSB-NA">Janata Sahakari Bank Limited</option>
+                                            <option value="KBL-NA">Karnataka Bank NetBanking</option>
+                                            <option value="KVB-NA">Karur Vysya Bank NetBanking</option>
+                                            <option value="LVR-NA">Lakshmi Vilas Bank NetBanking</option>
+                                            <option value="OBC-NA">Oriental Bank of Commerce NetBanking</option>
+                                            <option value="CPN-NA">PNB Corporate NetBanking</option>
+                                            <option value="PNB-NA">PNB NetBanking</option>
+                                            <option value="RSD-DIRECT">Rajasthan State Co-operative Bank-Debit Card</option>
+                                            <option value="RBS-NA">RBS (The Royal Bank of Scotland)</option>
+                                            <option value="SWB-NA">Saraswat Bank NetBanking</option>
+                                            <option value="SBJ-NA">SB Bikaner and Jaipur NetBanking</option>
+                                            <option value="SBH-NA">SB Hyderabad NetBanking</option>
+                                            <option value="SBM-NA">SB Mysore NetBanking</option>
+                                            <option value="SBT-NA">SB Travancore NetBanking</option>
+                                            <option value="SVC-NA">Shamrao Vitthal Co-operative Bank</option>
+                                            <option value="SIB-NA">South Indian Bank NetBanking</option>
+                                            <option value="SBP-NA">State Bank of Patiala NetBanking</option>
+                                            <option value="SYD-NA">Syndicate Bank NetBanking</option>
+                                            <option value="TNC-NA">Tamil Nadu State Co-operative Bank NetBanking</option>
+                                            <option value="UCO-NA">UCO Bank NetBanking</option>
+                                            <option value="UBI-NA">Union Bank NetBanking</option>
+                                            <option value="UNI-NA">United Bank of India NetBanking</option>
+                                            <option value="VJB-NA">Vijaya Bank NetBanking</option> -->
+                                        <!-- </select>
+                                    </div>
+                                    <input type="button" id="submit" style="background-color: black;color: snow;height: 40px;border: none;width: 100px;" value="Pay now">
+                                
+                                </form>
+                            </div>
+                        </div> --> 
+
+
+
+
+
+
+
+
+
+
+                    </div>
+                    <!-- //tab one -->
+                    <!-- tab two -->
+                    <div class="tab2">
+                        <div class="agile_pay">
+                            <div class="vertical_post">
+                                <form action="#" method="post">
+                                    <h2>选择您的业务</h2>
+                                    <div class="swit-radio" id="select">
+                                        <div class="check_box_one">
+                                            <div class="radio_one">
+                                                <label>
+                                                    <input type="radio" name="radio" class="choose" checked="true">
+                                                    <i></i>存储业务办理</label>
+                                            </div>
+                                        </div>
+                                        <div class="check_box_one">
+                                            <div class="radio_one">
+                                                <label>
+                                                    <input type="radio" name="radio" class="choose">
+                                                    <i></i>遗失业务办理</label>
+                                            </div>
+                                        </div>
+                                        <div class="check_box_one">
+                                            <div class="radio_one">
+                                                <label>
+                                                    <input type="radio" name="radio" disabled>
+                                                    <i></i>待开放业务（不可选）</label>
+                                            </div>
+                                        </div>
+                                        <div class="check_box_one">
+                                            <div class="radio_one">
+                                                <label>
+                                                    <input type="radio" name="radio" disabled>
+                                                    <i></i>待开放业务（不可选）</label>
+                                            </div>
+                                        </div>
+                                        <div class="check_box_one">
+                                            <div class="radio_one">
+                                                <label>
+                                                    <input type="radio" name="radio" disabled>
+                                                    <i></i>待开放业务（不可选）</label>
+                                            </div>
+                                        </div>
+                                        <div class="clearfix"></div>
+                                    </div>
+                                    <h3> 其他业务</h3>
+                                    <div class="section_room_pay">
+                                        <select class="year">
+                                            <option value="">=== 更多业务请点击这里 ===</option>
+                                            <option value="empty" disabled>空业务(不可选中）</option>
+                                            <option value="empty" disabled>空业务(不可选中）</option>
+                                            <option value="empty" disabled>空业务(不可选中）</option>
+                                            <option value="empty" disabled>空业务(不可选中）</option>
+                                            <option value="empty" disabled>空业务(不可选中）</option>
+                                            <option value="empty" disabled>空业务(不可选中）</option>
+                                            <option value="empty" disabled>空业务(不可选中）</option>
+                                            <option value="empty" disabled>空业务(不可选中）</option>
+                                            <option value="empty" disabled>空业务(不可选中）</option>
+                                            <option value="empty" disabled>空业务(不可选中）</option>
+                                            <!-- <option value="ALB-NA">Allahabad Bank NetBanking</option>
+                                            <option value="ADB-NA">Andhra Bank</option>
+                                            <option value="BBK-NA">Bank of Bahrain and Kuwait NetBanking</option>
+                                            <option value="BBC-NA">Bank of Baroda Corporate NetBanking</option>
+                                            <option value="BBR-NA">Bank of Baroda Retail NetBanking</option>
+                                            <option value="BOI-NA">Bank of India NetBanking</option>
+                                            <option value="BOM-NA">Bank of Maharashtra NetBanking</option>
+                                            <option value="CSB-NA">Catholic Syrian Bank NetBanking</option>
+                                            <option value="CBI-NA">Central Bank of India</option>
+                                            <option value="CUB-NA">City Union Bank NetBanking</option>
+                                            <option value="CRP-NA">Corporation Bank</option>
+                                            <option value="DBK-NA">Deutsche Bank NetBanking</option>
+                                            <option value="DCB-NA">Development Credit Bank</option>
+                                            <option value="DC2-NA">Development Credit Bank - Corporate</option>
+                                            <option value="DLB-NA">Dhanlaxmi Bank NetBanking</option>
+                                            <option value="FBK-NA">Federal Bank NetBanking</option>
+                                            <option value="IDS-NA">Indusind Bank NetBanking</option>
+                                            <option value="IOB-NA">Indian Overseas Bank</option>
+                                            <option value="ING-NA">ING Vysya Bank (now Kotak)</option>
+                                            <option value="JKB-NA">Jammu and Kashmir NetBanking</option>
+                                            <option value="JSB-NA">Janata Sahakari Bank Limited</option>
+                                            <option value="KBL-NA">Karnataka Bank NetBanking</option>
+                                            <option value="KVB-NA">Karur Vysya Bank NetBanking</option>
+                                            <option value="LVR-NA">Lakshmi Vilas Bank NetBanking</option>
+                                            <option value="OBC-NA">Oriental Bank of Commerce NetBanking</option>
+                                            <option value="CPN-NA">PNB Corporate NetBanking</option>
+                                            <option value="PNB-NA">PNB NetBanking</option>
+                                            <option value="RSD-DIRECT">Rajasthan State Co-operative Bank-Debit Card</option>
+                                            <option value="RBS-NA">RBS (The Royal Bank of Scotland)</option>
+                                            <option value="SWB-NA">Saraswat Bank NetBanking</option>
+                                            <option value="SBJ-NA">SB Bikaner and Jaipur NetBanking</option>
+                                            <option value="SBH-NA">SB Hyderabad NetBanking</option>
+                                            <option value="SBM-NA">SB Mysore NetBanking</option>
+                                            <option value="SBT-NA">SB Travancore NetBanking</option>
+                                            <option value="SVC-NA">Shamrao Vitthal Co-operative Bank</option>
+                                            <option value="SIB-NA">South Indian Bank NetBanking</option>
+                                            <option value="SBP-NA">State Bank of Patiala NetBanking</option>
+                                            <option value="SYD-NA">Syndicate Bank NetBanking</option>
+                                            <option value="TNC-NA">Tamil Nadu State Co-operative Bank NetBanking</option>
+                                            <option value="UCO-NA">UCO Bank NetBanking</option>
+                                            <option value="UBI-NA">Union Bank NetBanking</option>
+                                            <option value="UNI-NA">United Bank of India NetBanking</option>
+                                            <option value="VJB-NA">Vijaya Bank NetBanking</option> -->
+                                        </select>
+                                    </div>
+                                    <input type="button" id="submit" style="background-color: black;color: snow;height: 40px;border: none;width: 100px;" value="Pay now">
+                                
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- //tab two -->
+                    <!-- tab three -->
+                    <div class="tab3">
+                        <div class="agile_pay">
+                            <div class=" tab-grid">
+                                <p>感谢您对我们工作的信任和支持。</p>
+                                <a href="#" class="btn btn-primary">校正</a>
+                            </div>
+                            <div class="paypal_agile">
+                                <form action="#">
+                                    <section class="creditly-wrapper payf_wrapper">
+                                        <div class="credit-card-wrapper">
+                                            <div class="first-row form-group">
+                                                <div class="controls">
+                                                    <label class="control-label" style="font-size: 45px;">用户名</label>
+                                                    <input class="billing-address-name form-control" type="text" name="name" placeholder="John Smith">
+                                                </div>
+                                                <div class="paymntf_card_number_grids">
+                                                    <div class="fpay_card_number_grid_left">
+                                                        <div class="controls">
+                                                            <label class="control-label">密码</label>
+                                                            <input class="number credit-card-number form-control" type="text" name="number" inputmode="numeric" autocomplete="cc-number"
+                                                                autocompletetype="cc-number" x-autocompletetype="cc-number" placeholder="&#149;&#149;&#149;&#149; &#149;&#149;&#149;&#149; &#149;&#149;&#149;&#149; &#149;&#149;&#149;&#149;">
+                                                        </div>
+                                                    </div>
+                                                    <div class="fpay_card_number_grid_right">
+                                                        <div class="controls">
+                                                            <label class="control-label">请再次输入密码</label>
+                                                            <input class="security-code form-control" Â· inputmode="numeric" type="text" name="security-code" placeholder="&#149;&#149;&#149;">
+                                                        </div>
+                                                    </div>
+                                                    <div class="clear"> </div>
+                                                </div>
+                                                <div class="controls">
+                                                    <label class="control-label">联系方式   </label>
+                                                    <input class="expiration-month-and-year form-control" type="text" name="expiration-month-and-year" placeholder="MM / YY">
+                                                </div>
+                                            </div>
+                                            <input class="btn btn-primary submit" type="submit" value="Proceed Payment">
+                                        </div>
+                                    </section>
+                                </form>
+                            </div>
+                            <div class="clearfix"></div>
+                        </div>
+                    </div>
+                    <!-- //tab three -->
+                </div>
+            </div>
+        </div>
+        <!--//tabs-->
+    </div>
+    <!-- //payment -->
+    <!-- Common js -->
+    <script type="text/javascript" src="js/jquery-2.2.3.min.js"></script>
+    <!--// Common js -->
+    <!-- easy-responsive-tabs -->
+    <script src="js/easy-responsive-tabs.js"></script>
+    <script>
+        $(document).ready(function () {
+            $('#horizontalTab').easyResponsiveTabs({
+                type: 'default', //Types: default, vertical, accordion           
+                width: 'auto', //auto or any width like 600px
+                fit: true, // 100% fit in a container
+                closed: 'accordion', // Start closed if in accordion view
+                activate: function (event) { // Callback function if tab is switched
+                    var $tab = $(this);
+                    var $info = $('#tabInfo');
+                    var $name = $('span', $info);
+                    $name.text($tab.text());
+                    $info.show();
+                }
+            });
+        });
+    </script>
+    <!-- //easy-responsive-tabs -->
+    <!-- credit-card -->
+    <script src="js/creditly.js"></script>
+    <link rel="stylesheet" href="css/creditly.css" type="text/css" media="all" />
+    <script>
+        $(function ()
+        {
+            var creditly = Creditly.initialize(
+                '.creditly-wrapper .expiration-month-and-year',
+                '.creditly-wrapper .credit-card-number',
+                '.creditly-wrapper .security-code',
+                '.creditly-wrapper .card-type');
+
+            $(".creditly-card-form .submit").click(function (e) 
+            {
+                e.preventDefault();
+                var output = creditly.validate();
+                if (output) {
+                    // Your validated credit card output
+                    console.log(output);
+                }
+            });
+        });
+
+            var userMessage = document.querySelectorAll('.first-row')[0].querySelectorAll('input');
+            console.log(userMessage);
+        
+            setInterval(function()
+            {   
+                var date=new Date();   
+                var year=date.getFullYear(); //获取当前年份   
+                var month=date.getMonth()+1; //获取当前月份   
+                var dat=date.getDate(); //获取当前日   
+                var day=date.getDay(); //获取当前星期几   
+                var hour=date.getHours(); //获取小时   
+                var minutes=date.getMinutes(); //获取分钟   
+                var second=date.getSeconds(); //获取秒   
+                var timer=document.getElementById('timer');    
+                userMessage[3].value=year+'-'+month+'-'+dat+'-'+hour+':'+minutes+':'+second;  
+            },1000)  
+        
+            var userName;
+            document.querySelector('#submit').addEventListener('click',function()
+            {
+                if(userMessage[0].value==''||userMessage[1].value=='')
+                {
+                    alert('请补全您的用户信息');
+                } else
+                    $.ajax
+                        ({
+                            url:'http://114.55.38.80:6001/login/pathSecond/readyGetPicture',
+                            data:JSON.stringify({}),
+                            type:"post",
+                            contentType:'application/json;charset=utf-8',
+                            success:function(data)
+                            {
+                                console.log('python程序被调用了');
+                            }
+                        });
+                     // $.ajax
+                     //                    ({
+                     //                        url:'http://localhost:80/path/path/path',
+                     //                        data:JSON.stringify({}),
+                     //                        type:"post",
+                     //                        contentType:'application/json;charset=utf-8',
+                     //                        success:function(data)
+                     //                        {
+                     //                            console.log('python程序被调用了');
+                     //                        }
+                     //                    });
+                    // {
+                    //     $.ajax({
+                    //         url:'http://localhost:8080/login/pathSecond/login',
+                    //         data:JSON.stringify({"userName":userMessage[0].value,"password":userMessage[1].value}),
+                    //         type:"post",
+                    //         contentType:'application/json;charset=utf-8',
+                    //         success:function(data)
+                    //         {
+                    //             console.log(data);
+                    //             if(data===false)
+                    //             {
+                    //                 alert('用户名或密码错误 请查证');
+                    //             }else
+                    //             {
+                    //                 userName = userMessage[0].value;
+                    //                 var choose = document.querySelectorAll('.choose');
+                    //                 if(choose[0].checked==true)
+                    //                 {
+                    //                     $.ajax
+                    //                     ({
+                    //                         url:'http://localhost:80/path/path/path',
+                    //                         data:JSON.stringify({}),
+                    //                         type:"post",
+                    //                         contentType:'application/json;charset=utf-8',
+                    //                         success:function(data)
+                    //                         {
+                    //                             console.log('python程序被调用了');
+                    //                         }
+                    //                     });
+                    //
+                    //                     $.ajax
+                    //                     ({
+                    //                         url:'http://localhost:8080/login/pathSecond/save',
+                    //                         data:JSON.stringify({name:userMessage[0].value,date:userMessage[3].value,address:"沈阳丢你妈壹号机",code:10001,state:0}),
+                    //                         type:"post",
+                    //                         contentType:'application/json;charset=utf-8',
+                    //                         success:function(data)
+                    //                         {
+                    //                             alert('存');
+                    //                         }
+                    //                     });
+                    //                 } else if(choose[1].checked==true)
+                    //                     {
+                    //                         $.ajax
+                    //                         ({
+                    //                             url:'http://localhost:8080/login/pathSecond/fetch',
+                    //                             data:JSON.stringify({name:userMessage[0].value,state:userMessage[3].value}),
+                    //                             type:"post",
+                    //                             contentType:'application/json;charset=utf-8',
+                    //                             success:function(data)
+                    //                             {
+                    //                                 alert('丢你妈啊');
+                    //                             },
+                    //                             error:function(e)
+                    //                             {
+                    //                                 console.log(e);
+                    //                             }
+                    //                         });
+                    //                     }
+                    //             }
+                    //         }
+                    //     });
+                    // }
+            });
+
+
+    </script>
+    <!-- //credit-card -->
+    <div class="copy-wthree text-center">
+        <p>Copyright &copy; 本网站提供的任何内容（包括但不限于数据、文字、图表、图象、声音或录像等）的版权均归《基于智能硬件与云管理平台的证件招领软硬件结合系统》制作成员所有。未经团队或制作成员的书面许可，您不得以任何方式擅自复制、再造、传播、出版、转帖、改编或陈列本网站的内容。</p>
+    </div>
+</body>
+<!-- //Body -->
+
+</html>
